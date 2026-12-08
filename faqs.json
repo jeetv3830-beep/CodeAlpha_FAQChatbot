@@ -1,0 +1,113 @@
+
+[
+  {
+    "id": 1,
+    "question": "How many tasks do I need to complete?",
+    "variations": [
+      "How many projects are required?",
+      "What is the minimum number of tasks?",
+      "How many tasks should I finish?"
+    ],
+    "answer": "The instructions ask interns to complete any 2 or 3 out of the 4 available tasks. The completion note also mentions a minimum of two or three tasks, so confirm the exact requirement with CodeAlpha if needed."
+  },
+  {
+    "id": 2,
+    "question": "Where should I upload my source code?",
+    "variations": [
+      "Where do I submit my code?",
+      "Should I upload my project to GitHub?",
+      "Where should my project files go?"
+    ],
+    "answer": "Upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName."
+  },
+  {
+    "id": 3,
+    "question": "What should my GitHub repository be named?",
+    "variations": [
+      "What is the repository naming format?",
+      "How should I name my GitHub repo?"
+    ],
+    "answer": "Use the repository naming format CodeAlpha_ProjectName."
+  },
+  {
+    "id": 4,
+    "question": "Where do I submit my completed task?",
+    "variations": [
+      "How do I submit my internship project?",
+      "Where is the submission form?",
+      "How should I submit my work?"
+    ],
+    "answer": "Submit your completed task through the submission form shared in your respective WhatsApp group."
+  },
+  {
+    "id": 5,
+    "question": "Do I need to post about my internship on LinkedIn?",
+    "variations": [
+      "Is a LinkedIn post required?",
+      "Should I share my internship status?"
+    ],
+    "answer": "Yes. Share your internship status on LinkedIn and tag @CodeAlpha."
+  },
+  {
+    "id": 6,
+    "question": "What is the first AI internship task?",
+    "variations": [
+      "Tell me about task one",
+      "What is the language translation project?"
+    ],
+    "answer": "Task 1 is a Language Translation Tool. It should allow users to enter text, select source and target languages, and receive translated text using a translation API."
+  },
+  {
+    "id": 7,
+    "question": "What is the second AI internship task?",
+    "variations": [
+      "Tell me about task two",
+      "What is the FAQ chatbot project?"
+    ],
+    "answer": "Task 2 is a Chatbot for FAQs. It involves collecting FAQs, preprocessing text using NLP, matching questions using cosine similarity or intent matching, and displaying the best matching answer."
+  },
+  {
+    "id": 8,
+    "question": "What is the third AI internship task?",
+    "variations": [
+      "Tell me about task three",
+      "What is AI music generation?"
+    ],
+    "answer": "Task 3 is Music Generation with AI. It involves collecting MIDI music data, preprocessing note sequences, building an RNN such as an LSTM or a GAN, and generating new music."
+  },
+  {
+    "id": 9,
+    "question": "What is the fourth AI internship task?",
+    "variations": [
+      "Tell me about task four",
+      "What is object detection and tracking?"
+    ],
+    "answer": "Task 4 is Object Detection and Tracking. It involves using OpenCV with a pretrained model such as YOLO or Faster R-CNN, detecting objects in video frames, and tracking them using SORT or Deep SORT."
+  },
+  {
+    "id": 10,
+    "question": "What benefits do interns receive?",
+    "variations": [
+      "What are the internship perks?",
+      "Do I get an internship certificate?",
+      "What do I receive after the internship?"
+    ],
+    "answer": "The listed internship perks include an offer letter, QR-verified completion certificate, unique ID certificate, performance-based letter of recommendation, job opportunities or placement support, and resume-building support."
+  },
+  {
+    "id": 11,
+    "question": "How can I contact CodeAlpha?",
+    "variations": [
+      "What is the CodeAlpha email address?",
+      "How do I contact the company?",
+      "Who is CodeAlpha?",
+      "Tell me about CodeAlpha.",
+      "Can you explain what CodeAlpha is?",
+      "What does CodeAlpha do?",
+      "Give me information about CodeAlpha.",
+      "What is CodeAlpha company?",
+      "Could you introduce CodeAlpha?"
+    ],
+    "answer": "Website: www.codealpha.tech. WhatsApp: +91 9336576683. Email: services@codealpha.tech or services.codealpha@gmail.com."
+  }
+]
